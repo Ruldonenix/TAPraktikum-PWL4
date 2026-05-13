@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Book;
 use App\Models\Bookshelf;
+use Barryvdh\DomPDF\Facade\Pdf;
 use Illuminate\Http\Request;
 
 class BookController extends Controller
@@ -123,6 +124,14 @@ class BookController extends Controller
      */
     public function destroy(string $id)
     {
-        //
+        $book = Book::findOrFail($id);
+        $book->delete();
+        return redirect()->route('book');
+    }
+
+    public function print(){
+        $books = Book::all();
+        $pdf = Pdf::loadView('books.print', ['books' => $books] );
+        return $pdf->download('data_buku.pdf');
     }
 }

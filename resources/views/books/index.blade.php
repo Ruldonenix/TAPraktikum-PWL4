@@ -9,6 +9,7 @@
         <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
             <div class="mb-6">
                 <x-primary-button tag="a" href="{{ route('book.create') }}">Tambah Data Buku</x-primary-button>
+                <x-primary-button tag="a" href="{{ route('book.print') }}" target='blank'>Cetak Buku</x-primary-button>
             </div>
 
             <x-table>
@@ -44,8 +45,15 @@
                             @endif
                         </td>
                         <td>{{ $book->bookshelf->code }}-{{ $book->bookshelf->name }}</td>
-                        <td>
+                        <td class="flex gap-2">
                             <x-primary-button tag="a" href="{{ route('book.edit', $book->id) }}">Edit</x-primary-button>
+                            <form action="{{ route('book.delete', $book->id) }}" method="POST">
+                                @csrf
+                                @method('DELETE')
+                                <x-danger-button onclick="return confirm('Yakin  mau hapus data ini?')">
+                                    Hapus
+                                </x-danger-button>
+                            </form>
                         </td>
                     </tr>
                 @endforeach
