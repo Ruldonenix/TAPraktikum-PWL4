@@ -47,6 +47,7 @@
                         <td>{{ $book->bookshelf->code }}-{{ $book->bookshelf->name }}</td>
                         <td class="flex gap-2">
                             <x-primary-button tag="a" href="{{ route('book.edit', $book->id) }}">Edit</x-primary-button>
+                            <x-primary-button tag="a" href="{{ route('book.show', $book->id) }}">Detail</x-primary-button>
                             <form action="{{ route('book.delete', $book->id) }}" method="POST">
                                 @csrf
                                 @method('DELETE')

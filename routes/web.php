@@ -27,7 +27,7 @@ Route::middleware('auth')->group(function (){
     Route::patch('/book/update/{id}', [BookController::class, 'update'])->name('book.update');
     Route::delete('/book/delete/{id}', [BookController::class, 'destroy'])->name('book.delete');
     Route::get('/book/print', [BookController::class, 'print'])->name('book.print');
-
+    Route::get('/book/show/{id}', [BookController::class, 'show'])->name('book.show');
     });
 
 require __DIR__.'/auth.php';

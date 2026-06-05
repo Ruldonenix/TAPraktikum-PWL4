@@ -20,7 +20,31 @@ class BookSeeder extends Seeder
                 'publisher' => 'Informatika Press',
                 'city' => 'Cianjur',
                 'bookshelf_id' => 1,
-            ]
+            ],
+            [
+                'title' => 'Attack on Titan Vol.5',
+                'author' => 'Hajime Isayama',
+                'year' => 2009,
+                'publisher' => 'Kodansha',
+                'city' => 'Tokyo',
+                'bookshelf_id' => 2,
+            ],
+            [
+                'title' => 'Sakamoto Days Vol.6',
+                'author' => 'Yuto Suzuki',
+                'year' => 2020,
+                'publisher' => 'Shueisha',
+                'city' => 'Tokyo',
+                'bookshelf_id' => 2,
+            ],
+            [
+                'title' => 'That Time I Got Reincarnated as a Slime Vol.10',
+                'author' => 'Fuse',
+                'year' => 2015,
+                'publisher' => 'Kondansha',
+                'city' => 'Tokyo',
+                'bookshelf_id' => 3,
+            ],
         ]);
     }
 }

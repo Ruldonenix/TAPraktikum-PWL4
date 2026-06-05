@@ -19,8 +19,25 @@ class BookshelfSeeder extends Seeder
                 'id' => 1,
                 'code' => 'A1',
                 'name' => 'Programming'
-            ]
-           
+            ],
+
+            [
+                'id' => 2,
+                'code' => 'A2',
+                'name' => 'Manga'
+            ],
+
+            [
+                'id' => 3,
+                'code' => 'A3',
+                'name' => 'Novel'
+            ],
+
+            [
+                'id' => 4,
+                'code' => 'A4',
+                'name' => 'Sains'
+            ],
         ]);
     }
 }

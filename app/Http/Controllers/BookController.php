@@ -69,7 +69,9 @@ class BookController extends Controller
      */
     public function show(string $id)
     {
+        $detailBuku = Book::findOrFail($id);        
 
+        return view('books.show', compact('detailBuku'));
     }
 
     /**
