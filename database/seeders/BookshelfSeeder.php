@@ -32,12 +32,6 @@ class BookshelfSeeder extends Seeder
                 'code' => 'A3',
                 'name' => 'Novel'
             ],
-
-            [
-                'id' => 4,
-                'code' => 'A4',
-                'name' => 'Sains'
-            ],
         ]);
     }
 }
